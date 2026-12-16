@@ -24,6 +24,10 @@ npm run build:preview  # self-contained copy for hosted previews (dist-preview/)
 | Categories / collections | `src/data/categories.ts` |
 | Etsy shop URL, social links, contact details, contact-form endpoint | `src/data/settings.ts` |
 | Navigation menus | `src/data/navigation.ts` |
+| Homepage copy: brand intro, "How buying works", product spotlight, FAQs | `src/data/home.ts` |
+| "Which Transporter do I have?" guide | `src/data/generations.ts` |
+| Customer reviews and Etsy rating | `src/data/reviews.ts` |
+| "In the van" photo strip | `src/data/gallery.ts` |
 
 ### Adding a product
 
@@ -34,6 +38,11 @@ Add one object to the `products` array in `src/data/products.ts`. The homepage, 
 - `compatibility`: only the generations you've confirmed (`'T4' | 'T5' | 'T6'`). These drive the shop's Transporter filter.
 - `featured: true` puts it in the homepage Featured Products row (five fit across on desktop).
 - `active: false` hides it everywhere without deleting it.
+
+### Homepage sections that appear when you add content
+
+- **Reviews:** add genuine reviews (for example copied from your Etsy shop) to `src/data/reviews.ts`, plus your Etsy average rating and review count. The section stays hidden while the list is empty.
+- **In the van:** add photos to `public/images/gallery/` and list them in `src/data/gallery.ts`. Hidden while empty.
 
 ### Links that are switched off until configured
 
@@ -58,3 +67,4 @@ This is a single-page app with clean URLs, so the host must serve `index.html` f
 - Each product's Etsy listing URL, plus the Etsy shop URL.
 - Social media URLs and contact details.
 - Final Privacy Policy and Terms wording (both pages carry short interim text).
+- Your own delivery, returns and international shipping details for the FAQ (currently they point to each Etsy listing), and a line about who is behind VANWERX for the brand intro.

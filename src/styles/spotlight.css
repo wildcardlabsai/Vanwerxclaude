@@ -1,0 +1,21 @@
+.spotlight { display: grid; grid-template-columns: 1.1fr 1fr; background: var(--charcoal); color: var(--white); }
+.spotlight__media { position: relative; min-height: 340px; overflow: hidden; background: var(--black); }
+.spotlight__media img, .spotlight__media .img-pending { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.spotlight__stripes { --stripe-w: 16px; top: 0; bottom: 0; right: -18px; transform: skewX(-18deg); }
+.spotlight__body { display: flex; flex-direction: column; justify-content: center; padding: 40px max(24px, calc((100vw - var(--container)) / 2 + 24px)) 40px 56px; }
+.spotlight__eyebrow { margin: 0 0 10px; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--yellow); }
+.spotlight .section-title { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
+.spotlight__desc { margin: 14px 0 16px; color: #d4d7db; font-size: 1.05rem; max-width: 48ch; }
+.spotlight__list { display: grid; gap: 10px; margin-bottom: 24px; }
+.spotlight__list li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.spotlight__list svg { width: 20px; height: 20px; padding: 3px; flex-shrink: 0; border-radius: 50%; background: var(--red); color: var(--white); }
+.spotlight__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; }
+.spotlight__btn { min-width: 240px; }
+.spotlight .btn--disabled { background: #2c2f34; color: #9aa0a7; }
+
+@media (max-width: 860px) {
+  .spotlight { grid-template-columns: 1fr; }
+  .spotlight__media { min-height: 0; aspect-ratio: 16 / 10; }
+  .spotlight__body { padding: 30px 24px 36px; }
+  .spotlight__btn { min-width: 0; flex: 1 1 220px; }
+}

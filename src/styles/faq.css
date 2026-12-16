@@ -1,0 +1,18 @@
+.faq { display: grid; grid-template-columns: 1fr 2fr; gap: 24px 56px; align-items: start; }
+.faq__intro p { margin: 16px 0 12px; color: #3c4046; max-width: 36ch; }
+.faq__list { border-top: 2px solid var(--charcoal); }
+.faq__item { border-bottom: 1px solid #d5d7da; }
+.faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 56px; padding: 14px 4px; cursor: pointer; list-style: none;
+  font-size: 1.05rem; font-weight: 700;
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary:hover { color: var(--red); }
+.faq__item summary svg { width: 22px; height: 22px; flex-shrink: 0; color: var(--red); transition: transform 0.2s; }
+.faq__item[open] summary svg { transform: rotate(45deg); }
+.faq__item p { margin: 0; padding: 0 40px 18px 4px; color: #3c4046; max-width: 70ch; }
+
+@media (max-width: 860px) {
+  .faq { grid-template-columns: 1fr; }
+}

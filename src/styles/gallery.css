@@ -1,0 +1,6 @@
+.gallery { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 24px 8px max(24px, calc((100vw - var(--container)) / 2 + 24px)); scrollbar-width: thin; }
+.gallery li { flex: 0 0 min(320px, 78vw); scroll-snap-align: start; }
+.gallery figure { margin: 0; position: relative; border-radius: var(--radius); overflow: hidden; background: var(--black); }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 10px; color: var(--white); font-weight: 600; font-size: 0.9rem; background: linear-gradient(transparent, rgba(8, 9, 11, 0.85)); }
+.section-head .link-arrow svg:first-child { color: inherit; }
