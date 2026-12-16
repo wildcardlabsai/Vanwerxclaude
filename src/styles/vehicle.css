@@ -2,7 +2,7 @@
   color: var(--white);
   background:
     linear-gradient(90deg, var(--black) 0%, rgba(8, 9, 11, 0.9) 30%, rgba(8, 9, 11, 0.55) 60%, rgba(8, 9, 11, 0.85) 100%),
-    url('/images/brand/transporter-interior.jpg') center 40% / cover no-repeat,
+    url('../assets/images/transporter-interior.jpg') center 40% / cover no-repeat,
     var(--black);
 }
 .vehicle__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; padding-top: 30px; padding-bottom: 30px; }

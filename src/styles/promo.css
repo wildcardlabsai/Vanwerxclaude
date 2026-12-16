@@ -2,7 +2,7 @@
   position: relative; overflow: hidden; color: var(--white);
   background:
     linear-gradient(90deg, var(--black) 0%, rgba(8, 9, 11, 0.85) 28%, rgba(8, 9, 11, 0.2) 55%, rgba(8, 9, 11, 0.6) 100%),
-    url('/images/brand/grille-banner.jpg') 70% center / cover no-repeat,
+    url('../assets/images/grille-banner.jpg') 70% center / cover no-repeat,
     var(--black);
 }
 .promo__inner { display: flex; align-items: center; min-height: 230px; padding-top: 34px; padding-bottom: 34px; }

@@ -1,5 +1,6 @@
 import { RacingStripes } from './RacingStripes';
 import '../styles/product-image.css';
+import { asset } from '../lib/asset';
 
 /** Product / category photo, or a branded panel when no photo exists yet. */
 export function ProductImage({ src, alt, eager = false }: { src: string; alt: string; eager?: boolean }) {
@@ -12,5 +13,5 @@ export function ProductImage({ src, alt, eager = false }: { src: string; alt: st
       </div>
     );
   }
-  return <img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="560" height="320" />;
+  return <img src={asset(src)} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="560" height="320" />;
 }

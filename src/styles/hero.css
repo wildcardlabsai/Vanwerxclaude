@@ -7,7 +7,7 @@
   color: var(--white);
   background:
     linear-gradient(90deg, rgba(8, 9, 11, 0.92) 0%, rgba(8, 9, 11, 0.65) 26%, rgba(8, 9, 11, 0) 50%),
-    url('/images/brand/hero-transporters.jpg') 60% 62% / cover no-repeat,
+    url('../assets/images/hero-transporters.jpg') 60% 62% / cover no-repeat,
     var(--black);
 }
 .hero__stripes { --stripe-w: 18px; top: 0; left: 40px; height: 60%; transform: skewX(-24deg); transform-origin: top left; }
@@ -34,7 +34,7 @@
     align-items: flex-end;
     background:
       linear-gradient(180deg, rgba(8, 9, 11, 0.25) 0%, rgba(8, 9, 11, 0.55) 45%, rgba(8, 9, 11, 0.92) 100%),
-      url('/images/brand/hero-transporters-1200.jpg') 72% 30% / cover no-repeat,
+      url('../assets/images/hero-transporters-1200.jpg') 72% 30% / cover no-repeat,
       var(--black);
   }
   .hero__stripes { --stripe-w: 11px; left: 20px; height: 42%; }

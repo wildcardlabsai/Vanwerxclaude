@@ -11,7 +11,10 @@ npm install
 npm run dev       # local development
 npm run build     # type-check and production build to dist/
 npm run preview   # serve the production build
+npm run build:preview  # self-contained copy for hosted previews (dist-preview/)
 ```
+
+`build:preview` uses relative paths and in-memory navigation, so it works inside sandboxed preview hosts that can't serve clean URLs. Use `npm run build` for the real site.
 
 ## Where to change things
 
@@ -27,7 +30,7 @@ npm run preview   # serve the production build
 Add one object to the `products` array in `src/data/products.ts`. The homepage, shop, collections and footer all read from it, so nothing else needs editing.
 
 - `etsyUrl`: the product's own Etsy listing URL. While it's empty, the card shows "Listing coming soon" with a disabled button.
-- `image`: put the photo in `public/images/products/` and reference it as `/images/products/<file>.jpg`. An empty value shows a branded "Photo coming soon" panel.
+- `image`: put the photo in `public/images/products/` and reference it as `/images/products/<file>.jpg`. (Background photos used by the hero and banners live in `src/assets/images/`.) An empty value shows a branded "Photo coming soon" panel.
 - `compatibility`: only the generations you've confirmed (`'T4' | 'T5' | 'T6'`). These drive the shop's Transporter filter.
 - `featured: true` puts it in the homepage Featured Products row (five fit across on desktop).
 - `active: false` hides it everywhere without deleting it.

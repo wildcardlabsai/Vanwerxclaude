@@ -4,6 +4,7 @@ import { PageHeader } from '../components/PageHeader';
 import { SectionTitle } from '../components/SectionTitle';
 import { useSeo } from '../hooks/useSeo';
 import '../styles/about.css';
+import interiorImg from '../assets/images/transporter-interior.jpg';
 
 const values = [
   {
@@ -56,7 +57,7 @@ export default function About() {
           </div>
           <div className="about__image">
             <img
-              src="/images/brand/transporter-interior.jpg"
+              src={interiorImg}
               alt="Volkswagen Transporter interior with leather seats and fitted units"
               loading="lazy"
               width="1470"

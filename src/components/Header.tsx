@@ -4,6 +4,7 @@ import { ExternalLink, Menu, Search, X } from 'lucide-react';
 import { mainNav } from '../data/navigation';
 import { settings } from '../data/settings';
 import '../styles/header.css';
+import { asset } from '../lib/asset';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -50,7 +51,7 @@ export function Header() {
     <header className={`header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="container header__inner">
         <Link to="/" className="header__logo" aria-label="VANWERX home">
-          <img src={settings.logo} alt="VANWERX Transporter Accessories" width="230" height="79" />
+          <img src={asset(settings.logo)} alt="VANWERX Transporter Accessories" width="230" height="79" />
         </Link>
 
         <nav id="main-nav" className={`nav${menuOpen ? ' is-open' : ''}`} aria-label="Main">

@@ -7,6 +7,7 @@ import { settings } from '../data/settings';
 import { RacingStripes } from './RacingStripes';
 import { SocialLinks } from './SocialLinks';
 import '../styles/footer.css';
+import { asset } from '../lib/asset';
 
 export function Footer() {
   const shopCategories = sortedCategories.filter((c) => activeProducts.some((p) => p.category === c.id));
@@ -18,7 +19,7 @@ export function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <Link to="/" aria-label="VANWERX home">
-            <img src={settings.logo} alt="VANWERX Transporter Accessories" width="200" height="69" loading="lazy" />
+            <img src={asset(settings.logo)} alt="VANWERX Transporter Accessories" width="200" height="69" loading="lazy" />
           </Link>
           <p>Practical, precision-fit accessories for Volkswagen Transporter owners.</p>
           <SocialLinks />
