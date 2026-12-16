@@ -1,0 +1,15 @@
+.topbar { background: var(--black); color: #e9eaec; font-size: 0.8rem; font-weight: 500; border-bottom: 1px solid #1d1f23; }
+.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 34px; }
+.topbar__items { display: flex; gap: 44px; }
+.topbar__items li { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.topbar__items svg { width: 17px; height: 17px; }
+
+@media (max-width: 1024px) {
+  .topbar__items { gap: 24px; }
+  .topbar__items li:nth-child(4) { display: none; }
+}
+@media (max-width: 760px) {
+  .topbar__inner { justify-content: center; }
+  .topbar__items li:nth-child(n + 2) { display: none; }
+  .topbar__social { display: none; }
+}

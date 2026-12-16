@@ -1,0 +1,6 @@
+/* Silver / red / yellow racing stripes */
+.stripes { position: absolute; display: flex; pointer-events: none; }
+.stripes span { display: block; width: var(--stripe-w, 16px); height: 100%; }
+.stripes__silver { background: linear-gradient(180deg, #e9ebee, var(--silver) 60%, #8d9299); }
+.stripes__red { background: var(--red); }
+.stripes__yellow { background: var(--yellow); }

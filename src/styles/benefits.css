@@ -1,0 +1,12 @@
+.benefits { position: relative; overflow: hidden; background: var(--charcoal); color: var(--white); }
+.benefits__list { display: grid; grid-template-columns: repeat(4, 1fr); padding-top: 16px; padding-bottom: 16px; }
+.benefits__list li { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 4px 12px; font-weight: 700; font-size: 0.82rem; line-height: 1.15; text-transform: uppercase; letter-spacing: 0.03em; }
+.benefits__list li + li { border-left: 1px solid #3b3e44; }
+.benefits__list svg { width: 34px; height: 34px; flex-shrink: 0; }
+.benefits__stripes { --stripe-w: 13px; top: 0; bottom: 0; right: -10px; transform: skewX(-30deg); }
+
+@media (max-width: 760px) {
+  .benefits__list { grid-template-columns: repeat(2, 1fr); row-gap: 4px; padding-right: 40px; }
+  .benefits__list li { justify-content: flex-start; border-left: 0 !important; padding: 8px 4px; }
+  .benefits__list svg { width: 28px; height: 28px; }
+}

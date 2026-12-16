@@ -1,0 +1,8 @@
+.social { display: flex; align-items: center; gap: 14px; }
+.social a, .social__pending { display: grid; place-items: center; width: 22px; height: 22px; font-size: 1.1rem; }
+.social a { color: inherit; transition: color 0.2s; }
+.social a:hover { color: var(--yellow); }
+.social__pending { opacity: 0.35; cursor: default; }
+.social svg { width: 18px; height: 18px; }
+.social--dark { color: var(--charcoal); gap: 18px; }
+.social--dark svg { width: 22px; height: 22px; }
